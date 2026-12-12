@@ -1,0 +1,30 @@
+\documentclass{ctexart}                % 中文文档类
+\usepackage{amsmath}                   % 宏包: 公式
+\usepackage[authoryear,round]{natbib}  % 宏包: 作者-年份引用
+
+\title{数字普惠金融与家庭消费}
+\author{张三}
+\date{\today}
+
+\begin{document}
+\maketitle                             % 排出标题
+
+\section{引言}
+移动支付降低了交易成本, 家庭消费随之增加 \citep{Hu_2024}。
+
+空一行, 就是另起一段。
+
+\section{研究设计}
+\subsection{模型设定}
+基准模型如式~\eqref{eq:did} 所示:
+\begin{equation}
+  Y_{it} = \alpha + \beta D_{it} + \mu_i
+         + \lambda_t + \varepsilon_{it}
+  \label{eq:did}
+\end{equation}
+其中, $Y_{it}$ 为家庭 $i$ 在第 $t$ 年的人均消费, $D_{it}$ 表示是否使用移动支付,
+$\mu_i$ 与 $\lambda_t$ 为家庭与年份固定效应。
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}

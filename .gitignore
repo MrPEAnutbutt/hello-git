@@ -1,0 +1,13 @@
+# LaTeX 编译产物: 随时能重新编译, 不进仓库
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+*.pdf
+# macOS
+.DS_Store
