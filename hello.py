@@ -1,10 +1,16 @@
 # 第一个 Python 程序
-print("Hello, world!")
+print("Hello, python!")
+
 # 第一个 Python 程序
 print("Hello, git!")
+
+
+print("Hello, python!")
 # 第一个 Python 程序
-print("Hello, git!")
+
+print("Hello, python!")
 # 第一个 Python 程序
-print("Hello, git!")
+print("Hello, python!")
 # 第一个 Python 程序
-print("Hello, git!")
+print("Hello, python!")
+# 第一个 Python 程序
